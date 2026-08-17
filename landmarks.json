@@ -1,0 +1,200 @@
+{
+  "generatedAt": "2026-08-17T01:58:55.966Z",
+  "units": "cm",
+  "regions": {
+    "pelvis": {
+      "label": "Pelvis",
+      "color": "#3b8ff2"
+    },
+    "thorax": {
+      "label": "Right Leg",
+      "color": "#f2a63b"
+    },
+    "arm": {
+      "label": "Left Leg",
+      "color": "#e0435c"
+    }
+  },
+  "landmarks": [
+    {
+      "id": "lasis",
+      "name": "Mid Sacrum",
+      "abbr": "Mid Sacrum",
+      "group": "pelvis",
+      "desc": "Mid-way between LPSIS and RPSIS",
+      "position": {
+        "x": 0.07226366443282028,
+        "y": 107.42966428922253,
+        "z": -9.650151494588187
+      }
+    },
+    {
+      "id": "rasis",
+      "name": "R Lateral Femoral Epicondyle",
+      "abbr": "R Lat Epi",
+      "group": "thorax",
+      "desc": "R Lateral Femoral Epicondyle",
+      "position": {
+        "x": -12.247146703810301,
+        "y": 53.358731777121264,
+        "z": -0.7510496557355588
+      }
+    },
+    {
+      "id": "lpsis",
+      "name": "R Medial Femoral Epicondyle",
+      "abbr": "R Med Epi",
+      "group": "thorax",
+      "desc": "R Medial Femoral Epicondyle",
+      "position": {
+        "x": -4.259452653007685,
+        "y": 53.33705557033711,
+        "z": -0.7033517741319599
+      }
+    },
+    {
+      "id": "rpsis",
+      "name": "R Mid Shank",
+      "abbr": "R mid Shank",
+      "group": "thorax",
+      "desc": "R Mid Shank (lateral aspect)",
+      "position": {
+        "x": -12.520042242228726,
+        "y": 27.0695142005653,
+        "z": -0.09436003885662103
+      }
+    },
+    {
+      "id": "c7",
+      "name": "R Lateral Malleolus",
+      "abbr": "R Lat Mal",
+      "group": "thorax",
+      "desc": "R Lateral Malleolus",
+      "position": {
+        "x": -13.701371866291552,
+        "y": 7.288651280583565,
+        "z": -1.0493905694543386
+      }
+    },
+    {
+      "id": "t8",
+      "name": "R Medial Melleolus",
+      "abbr": "R Med Mal",
+      "group": "thorax",
+      "desc": "R Medial Malleolus",
+      "position": {
+        "x": -6.345751747348306,
+        "y": 8.259858978128925,
+        "z": -0.06956314945784925
+      }
+    },
+    {
+      "id": "sn",
+      "name": "R Calcaneus",
+      "abbr": "R Calc",
+      "group": "thorax",
+      "desc": "R Calcaneus (posterior)",
+      "position": {
+        "x": -11.331307517717057,
+        "y": 3.0305477136442818,
+        "z": -2.6057265766940247
+      }
+    },
+    {
+      "id": "xp",
+      "name": "R 2nd MTP",
+      "abbr": "R 2nd",
+      "group": "thorax",
+      "desc": "R 2nd Metatarsal head",
+      "position": {
+        "x": -9.244111649646833,
+        "y": 3.842204926134116,
+        "z": 13.060868231575142
+      }
+    },
+    {
+      "id": "l_acr",
+      "name": "L Lateral Femoral Epicondyle",
+      "abbr": "L Lat Epi",
+      "group": "arm",
+      "desc": "L Lateral Femoral Epicondyle",
+      "position": {
+        "x": 12.318165071502875,
+        "y": 54.02586053068146,
+        "z": -0.9788362877941985
+      }
+    },
+    {
+      "id": "r_acr",
+      "name": "L Medial Femoral Epicondyle",
+      "abbr": "L Med Epi",
+      "group": "arm",
+      "desc": "L Medial Femoral Epicondyle",
+      "position": {
+        "x": 3.8600595064816687,
+        "y": 53.25841734537205,
+        "z": -2.097980408977307
+      }
+    },
+    {
+      "id": "mid_hum",
+      "name": "L Mid Shank",
+      "abbr": "L mid Shank",
+      "group": "arm",
+      "desc": "L Mid Shank (lateral aspect)",
+      "position": {
+        "x": 12.534973941053991,
+        "y": 26.529246504309487,
+        "z": -0.16506258349100378
+      }
+    },
+    {
+      "id": "lat_epi",
+      "name": "L Lateral Malleolus",
+      "abbr": "L Lat Mal",
+      "group": "arm",
+      "desc": "L Lateral Malleolus",
+      "position": {
+        "x": 13.81242881494451,
+        "y": 7.176377385483789,
+        "z": -0.6583657644202603
+      }
+    },
+    {
+      "id": "med_epi",
+      "name": "L Medial Malleolus",
+      "abbr": "L Med Mal",
+      "group": "arm",
+      "desc": "L Medial Malleolus",
+      "position": {
+        "x": 6.232783724265467,
+        "y": 8.3646380110365,
+        "z": -0.28648431413296294
+      }
+    },
+    {
+      "id": "mid_fa",
+      "name": "L Calcaneus",
+      "abbr": "L Calc",
+      "group": "arm",
+      "desc": "L Calcaneus (posterior)",
+      "position": {
+        "x": 11.663585069578394,
+        "y": 3.4638576016412586,
+        "z": -2.56052473089413
+      }
+    },
+    {
+      "id": "sty_rad",
+      "name": "L 2nd MTP",
+      "abbr": "R 2nd",
+      "group": "arm",
+      "desc": "L 2nd Metatarsal head",
+      "position": {
+        "x": 9.238826033487012,
+        "y": 3.7157834925257305,
+        "z": 13.280962297704704
+      }
+    }
+  ]
+}
